@@ -11,8 +11,6 @@ on:
         description: 'Optional immutable builder-context commit (40 hex characters); blank uses main'
         required: false
         type: string
-  schedule:
-    - cron: '45 * * * *'
 
 # Allow this job to clone the repo and create a page deployment
 permissions:
