@@ -11,7 +11,9 @@ const source=await read('src/pages/index.astro');
 assert.ok(source.includes("document.body.classList.toggle('xray-mode')"));
 assert.ok(source.includes('engine.gravity.y = -1.2'));
 assert.ok(source.includes('updatePortals()'));
-assert.ok(journey.includes('Results pending')||journey.includes('Unconfirmed'),'Competition unknowns remain visible');
+// A stated result is shown as written; a competition without one shows its submission only, with no result wording.
+for(const c of bundle.competitions){assert.ok(journey.includes(`>${c.name.replaceAll('&','&amp;')}</h3>`),`Competition must be listed: ${c.id}`);const section=journey.slice(journey.indexOf(`>${c.name.replaceAll('&','&amp;')}</h3>`));assert.ok(section.includes('Submission: '),`Submission status must stay visible: ${c.id}`);if(c.result!==null)assert.ok(section.includes(`Result: ${c.result.replaceAll('&','&amp;')}`),`Stated result must stay visible: ${c.id}`);}
+if(bundle.competitions.every(c=>c.result===null))for(const page of [html,journey])assert.ok(!/Results pending|Result:/i.test(page),'No result wording for competitions without a stated result');
 assert.ok((await read('dist/ai-context.md')).includes(bundle.revision));
 assert.ok((await read('dist/resume.html')).includes(bundle.revision.slice(0,12)));
 const pdf=await readFile(new URL('dist/Roy_Wang_Resume.pdf',root));assert.ok(pdf.subarray(0,5).toString()==='%PDF-');assert.ok(pdf.length>10000);

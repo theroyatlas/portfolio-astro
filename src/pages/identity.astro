@@ -18,7 +18,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/,'');
         <p class="sources"><a href={project.repository}>Code ↗</a>{project.demo&&<a href={project.demo}>Live experience ↗</a>}</p>
       </article>
     ))}
-    <section class="competition"><h2>Hackathon record</h2>{identity.competitions.map(c=><article><h3>{c.name}</h3><p>{c.track} / {c.period}</p><p>{c.summary}</p><p>Submission: {c.submitted===null?'Unconfirmed':c.submitted?(c.review.state==='owner-attested'?'Owner attested':'Owner confirmed'):'Not submitted'} · Result: {c.result??'Results pending'}</p></article>)}</section>
+    <section class="competition"><h2>Hackathon record</h2>{identity.competitions.map(c=><article><h3>{c.name}</h3><p>{c.track} / {c.period}</p><p>{c.summary}</p><p>Submission: {c.submitted===null?'Unconfirmed':c.submitted?(c.review.state==='owner-attested'?'Owner attested':'Owner confirmed'):'Not submitted'}{c.result&&<> · Result: {c.result}</>}</p></article>)}</section>
     <footer><a href={`${base}/resume.html?v=${identity.revision.slice(0,12)}`}>View resume</a> · <a href={`${base}/ai-context.md`}>Context for AI agents</a> · <a href={`${base}/identity.json`}>Public data</a></footer>
   </main>
 </BaseLayout>
