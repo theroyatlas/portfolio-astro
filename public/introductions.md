@@ -1,4 +1,4 @@
-<!-- Generated from theroyatlas/builder-context. Edit canonical JSON, not this file. Revision: 9c3f63628b1a3edd11209aec4510836ceda059d315a4f63de347900dde5e7bfc -->
+<!-- Generated from theroyatlas/builder-context. Edit canonical JSON, not this file. Revision: d34b6c3a597a291933f257cb5314c004aaedcb0a299565ff6856433ec7ed3f69 -->
 # Introductions by audience
 
 ## AI Engineer / Full-stack Engineer
@@ -23,7 +23,7 @@ Emphasis: VIRAL: emergent narrative and visible causality; Nucleus.io: interacti
 Select only relevant projects from the current public bundle. Project and team attribution limits still apply.
 
 ## Hackathon Applications
-I am Roy Wang, an AI product builder interested in agent systems and new interactive experiences. VIRAL combines model-generated character decisions with deterministic simulation. AMD Developer Hackathon ACT III: submitted; results pending (source: owner-attested, 2026-10-19).
+I am Roy Wang, an AI product builder interested in agent systems and new interactive experiences. VIRAL combines model-generated character decisions with deterministic simulation. AMD Developer Hackathon ACT III: submitted (source: owner-attested, 2026-12-14).
 
 Emphasis: Working prototype and traceable technical evidence; Individual and team contribution must be confirmed per application; Submission is not acceptance or an award
 

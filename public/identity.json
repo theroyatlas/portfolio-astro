@@ -8,9 +8,9 @@
     "nameZh": "王語揚",
     "github": "theroyatlas",
     "headline": "Applied AI Engineer | LLM Agents",
-    "tagline": "I build and test LLM agents. Current focus: memory for AI agents.",
+    "tagline": "I build and test LLM agents: the model proposes, deterministic code validates, and every outcome can be traced back to its cause.",
     "location": "Taipei, Taiwan (UTC+8)",
-    "availability": "Open to Work · Global remote or relocation",
+    "availability": "Open to remote work",
     "email": "jg971402@gmail.com",
     "links": {
       "github": "https://github.com/theroyatlas",
@@ -19,7 +19,7 @@
     },
     "focus": [
       "LLM Agent Engineering",
-      "Agent Memory (current focus)",
+      "Agent Testing and Evaluation (current focus)",
       "Applied NLP",
       "Interactive Interfaces (WebGL)"
     ],
@@ -86,11 +86,11 @@
     "review": {
       "state": "owner-attested",
       "by": "theroyatlas",
-      "date": "2026-11-02",
+      "date": "2026-12-14",
       "evidence": [
-        "chat-roy-20261031-positioning"
+        "chat-roy-20261214-remote-eval"
       ],
-      "basis": "Chat approval for headline, tagline, location, availability, focus. Unchanged fields retain their prior evidence (published-baseline). Receipt SHA256: bd5886ab0c34d4e9b72c8435fa0737179a45fa928fd6ef953c789fd9a81db7c6."
+      "basis": "Chat approval for tagline, availability, focus. Unchanged fields retain their prior evidence (owner-attested). Receipt SHA256: 90fb68497b0739710bd745ef7d4c5fab2e31727b4f9f60628ce724e46817b18e."
     }
   },
   "projects": [
@@ -115,26 +115,27 @@
       ],
       "limitations": [
         "Live runs depend on model latency. Entertainment claims have not been validated with human playtesters.",
-        "Roy confirms completion and submission to AMD Developer Hackathon ACT III; results are pending. Division of work is explicitly owner-attested; competition results remain unknown."
+        "Roy confirms completion and submission to AMD Developer Hackathon ACT III. Division of work is explicitly owner-attested."
       ],
       "lessons": [
         "Separate model-generated decisions from deterministic state changes and make failures observable."
       ],
       "evidence": [
         "viral-readme",
-        "chat-roy-20261019-chat-attribution"
+        "chat-roy-20261019-chat-attribution",
+        "chat-roy-20261214-remote-eval"
       ],
-      "lastVerified": "2026-10-19",
+      "lastVerified": "2026-12-14",
       "featured": true,
       "order": 1,
       "review": {
         "state": "owner-attested",
         "by": "theroyatlas",
-        "date": "2026-10-19",
+        "date": "2026-12-14",
         "evidence": [
-          "chat-roy-20261019-chat-attribution"
+          "chat-roy-20261214-remote-eval"
         ],
-        "basis": "Chat approval for contribution, limitations. Unchanged fields retain their prior evidence (published-baseline). Receipt SHA256: 0827a9cf6c724093e9913b361e6d5951a9d5ce301ce7a808d30ab26178027f61."
+        "basis": "Chat approval for limitations. Unchanged fields retain their prior evidence (owner-attested). Receipt SHA256: 90fb68497b0739710bd745ef7d4c5fab2e31727b4f9f60628ce724e46817b18e."
       }
     },
     {
@@ -276,20 +277,21 @@
       "result": null,
       "team": null,
       "period": "2026-10",
-      "summary": "VIRAL is completed and submitted, according to Roy's explicit statement on 2026-10-19. Results are pending; no award is claimed. The official submission receipt has not been independently verified.",
+      "summary": "Roy submitted VIRAL with a teammate. The official submission receipt has not been independently verified.",
       "evidence": [
         "viral-readme",
-        "roy-viral-submitted"
+        "roy-viral-submitted",
+        "chat-roy-20261214-remote-eval"
       ],
-      "lastVerified": "2026-10-19",
+      "lastVerified": "2026-12-14",
       "review": {
         "state": "owner-attested",
         "by": "theroyatlas",
-        "date": "2026-10-19",
-        "basis": "Explicit owner instruction, recorded in evidence/owner-statements.json; results pending.",
+        "date": "2026-12-14",
         "evidence": [
-          "roy-viral-submitted"
-        ]
+          "chat-roy-20261214-remote-eval"
+        ],
+        "basis": "Chat approval for summary. Unchanged fields retain their prior evidence (owner-attested). Receipt SHA256: 90fb68497b0739710bd745ef7d4c5fab2e31727b4f9f60628ce724e46817b18e."
       }
     }
   ],
@@ -381,6 +383,22 @@
       "kind": "owner-attestation",
       "checkedAt": "2026-11-02",
       "commit": null
+    },
+    {
+      "id": "profile-readme-20261214",
+      "visibility": "public",
+      "url": "https://github.com/theroyatlas/theroyatlas/blob/aca0bf986d1f24daf85c6000c0b1bc44d50ca38e/README.md",
+      "kind": "repository-snapshot",
+      "checkedAt": "2026-12-14",
+      "commit": "aca0bf986d1f24daf85c6000c0b1bc44d50ca38e"
+    },
+    {
+      "id": "chat-roy-20261214-remote-eval",
+      "visibility": "public",
+      "url": null,
+      "kind": "owner-attestation",
+      "checkedAt": "2026-12-14",
+      "commit": null
     }
   ],
   "ownerStatements": [
@@ -392,28 +410,12 @@
       "statement": "Development direction: AI-native Consumer Products, AI Agent Engineering, Creative Technology, Interactive Experiences. Building products with usage, return visits and willingness to pay is an aspiration, not a reported outcome."
     },
     {
-      "id": "roy-viral-submitted",
+      "id": "roy-20261214-remote-eval",
       "by": "theroyatlas",
-      "date": "2026-10-19",
-      "source": "Explicit owner instruction during Identity OS phase 2",
-      "statement": "VIRAL has been completed and submitted to AMD Developer Hackathon ACT III. Competition results have not been announced.",
-      "verification": "Owner attestation; no official submission receipt or award independently verified."
-    },
-    {
-      "id": "roy-viral-team-contribution",
-      "by": "theroyatlas",
-      "date": "2026-10-19",
-      "source": "Explicit owner statement in the Identity OS conversation",
-      "statement": "VIRAL is a team project. Roy handled AI Agent testing and iteration; the teammate handled competition materials, interface and visual design; concept and gameplay were shared.",
-      "verification": "Owner-attested division of work. Completion and hackathon submission are previously owner-attested; results remain pending."
-    },
-    {
-      "id": "roy-20261031-direction-relocation",
-      "by": "theroyatlas",
-      "date": "2026-10-31",
-      "source": "Explicit owner statement in the Identity OS conversation",
-      "statement": "Roy is currently focusing on memory for AI agents and is open to global remote work and to relocating abroad.",
-      "verification": "Owner-attested direction and availability. Memory is a current focus, not a claim of published work or results."
+      "date": "2026-12-14",
+      "source": "Explicit owner approval in chat of the published profile README wording (theroyatlas/theroyatlas aca0bf9)",
+      "statement": "Applied AI engineer based in Taipei (UTC+8), open to remote work. Current focus: agent testing and evaluation. AMD Developer Hackathon ACT III · Track 4 (Create a New Kind of Experience), October 2026: submitted VIRAL with my teammate. Two-person hackathon team: I did the AI agent testing and iteration; my teammate did the competition materials, interface and visual design; we shared the concept and gameplay.",
+      "verification": "Owner-attested direction, availability, submission and division of work, quoted from the approved README. Agent testing and evaluation is a current focus, not a claim of published work."
     }
   ],
   "personas": [
@@ -450,7 +452,7 @@
     {
       "id": "hackathon",
       "label": "Hackathon Applications",
-      "introduction": "I am Roy Wang, an AI product builder interested in agent systems and new interactive experiences. VIRAL combines model-generated character decisions with deterministic simulation. AMD Developer Hackathon ACT III: submitted; results pending (source: owner-attested, 2026-10-19).",
+      "introduction": "I am Roy Wang, an AI product builder interested in agent systems and new interactive experiences. VIRAL combines model-generated character decisions with deterministic simulation. AMD Developer Hackathon ACT III: submitted (source: owner-attested, 2026-12-14).",
       "emphasis": [
         "Working prototype and traceable technical evidence",
         "Individual and team contribution must be confirmed per application",
@@ -458,5 +460,5 @@
       ]
     }
   ],
-  "revision": "9c3f63628b1a3edd11209aec4510836ceda059d315a4f63de347900dde5e7bfc"
+  "revision": "d34b6c3a597a291933f257cb5314c004aaedcb0a299565ff6856433ec7ed3f69"
 }

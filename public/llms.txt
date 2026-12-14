@@ -2,5 +2,5 @@
 Context: https://theroyatlas.github.io/portfolio-astro/ai-context.md
 Facts: https://theroyatlas.github.io/portfolio-astro/identity.json
 Introductions: https://theroyatlas.github.io/portfolio-astro/introductions.md
-Revision: 9c3f63628b1a3edd11209aec4510836ceda059d315a4f63de347900dde5e7bfc
+Revision: d34b6c3a597a291933f257cb5314c004aaedcb0a299565ff6856433ec7ed3f69
 New facts require Roy’s personal review. No inferred awards, roles or traction.

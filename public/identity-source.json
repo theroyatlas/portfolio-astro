@@ -1,23 +1,23 @@
 {
   "repository": "theroyatlas/builder-context",
-  "commit": "95a16d4c41cc3608a8ad3983b7d5ba8535b62362",
-  "revision": "9c3f63628b1a3edd11209aec4510836ceda059d315a4f63de347900dde5e7bfc",
+  "commit": "476aa892e11be7b7e312d24b7d0f93735dfa1c28",
+  "revision": "d34b6c3a597a291933f257cb5314c004aaedcb0a299565ff6856433ec7ed3f69",
   "snapshot": "public: links into the private source repository removed",
   "sourceFiles": {
-    "generated/public.json": "4f22381397bc0f6b1e6b980e5d43401a357986d572311307e4ac27a10669bdce",
-    "generated/profile-readme.md": "d88c273ed591d167a36f1d035cd1b090c84150410aa56d5d87940a2201ff33bb",
-    "AI_CONTEXT.md": "7396148942c6ff1a1a2e36e62ca9f9b77a48393b42d8b3174e2b905b0bd50004",
-    "generated/resume.md": "aed42805be73adfffa43857a092d99e9b15c473612e9683f8f4c0244dfb37e04",
-    "generated/resume.html": "edb3f6b33227cdfa1ec72400cad2d8e36310daf66507750deac513050ddb975e",
-    "generated/linkedin.md": "85447a60ae4b73b2ac70352e3c1066da69d3c5cea638fd694b2eda8f13ac3fe8",
-    "generated/applications.json": "7f68d5eb13ffbe219ff1737c2e63eb1b2cccf672734cb806de897b420dd02152",
-    "generated/introductions.md": "ef9ed2086d0cde12f5ac9b060800aa0c244a804de81f53cbce754710350126c4",
-    "generated/introductions.json": "a46beaba3ad31dba194c7bf2442adecbd5d9c42f7f5a71a640867b2e1ab94a15"
+    "generated/public.json": "383018c8904a12df3e30e678af74bd15aff82ccb7101ac1cb4cd0cdcf68467e2",
+    "generated/profile-readme.md": "e397af95972fcb41181f70404ad160e17ef53ed6f3d0b8db1318ed99def7b5fc",
+    "AI_CONTEXT.md": "e815f08647e743a43c1ed12231e9d2124e9ef320453e4b70cedcc1ece0e8bf02",
+    "generated/resume.md": "1c59520224ee163ec80822adea3855cbb20b7602ebacdc71b06d57c1f96039d0",
+    "generated/resume.html": "1e4c945f21b9a94422ed4b93920eab4e6cbaccb415bdfe2c8086468058df4ca6",
+    "generated/linkedin.md": "0ed7528a076c0915d2f58644c5f3a5c9a8b5b019b5264dd996623c0a8aa68dc1",
+    "generated/applications.json": "3a82ad5a0c5d29819b01381900ec77d46419e06a00aa26a2e04fabfb9436338a",
+    "generated/introductions.md": "0d917730f00976c2b0a7d625cd32c3bd3fbf208fab2ba6a448c878e8c4fc709f",
+    "generated/introductions.json": "8d9e1c597b94681f266d913b8c3d06393207a0f22c703e02a4736e391867e474"
   },
   "files": {
-    "generated/public.json": "3b5909d9480f775c547bce7ff8904f66f1aa04203169d1da5b9644630d0a3bc4",
-    "generated/resume.html": "66434e5c4a093bd55919c43931541eabf4ccdde0309c0fdf739fdb196a4e1e37",
-    "AI_CONTEXT.md": "a50ff1efaa0e92d1ba67300105558ab0e772aecac916779b0ca5ab2f853856a4",
-    "generated/introductions.md": "ef9ed2086d0cde12f5ac9b060800aa0c244a804de81f53cbce754710350126c4"
+    "generated/public.json": "892961c56677d695034c70d81e7cb2a1d7cdfb201a7e9ea6bec364a497f58f12",
+    "generated/resume.html": "f356d10da2393b456b851990e6f6add970814ec23b89a52866c84a096545f61c",
+    "AI_CONTEXT.md": "18e49c69b6419a0da164fedd7b5def6a97a7d54e389694af6a501305c0f1266f",
+    "generated/introductions.md": "0d917730f00976c2b0a7d625cd32c3bd3fbf208fab2ba6a448c878e8c4fc709f"
   }
 }

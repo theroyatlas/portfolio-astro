@@ -1,8 +1,8 @@
-<!-- Generated from theroyatlas/builder-context. Edit canonical JSON, not this file. Revision: 9c3f63628b1a3edd11209aec4510836ceda059d315a4f63de347900dde5e7bfc -->
+<!-- Generated from theroyatlas/builder-context. Edit canonical JSON, not this file. Revision: d34b6c3a597a291933f257cb5314c004aaedcb0a299565ff6856433ec7ed3f69 -->
 # Roy Identity OS - shared agent context
 
 Source: https://theroyatlas.github.io/portfolio-astro/identity.json
-Revision: 9c3f63628b1a3edd11209aec4510836ceda059d315a4f63de347900dde5e7bfc
+Revision: d34b6c3a597a291933f257cb5314c004aaedcb0a299565ff6856433ec7ed3f69
 
 ## Read this first
 - Public canonical facts live in profile/, projects/, competitions/, and evidence/.
@@ -17,8 +17,8 @@ Revision: 9c3f63628b1a3edd11209aec4510836ceda059d315a4f63de347900dde5e7bfc
 ## Profile
 Yuyang (Roy) Wang (王語揚)
 Applied AI Engineer | LLM Agents
-I build and test LLM agents. Current focus: memory for AI agents.
-Taipei, Taiwan (UTC+8); Open to Work · Global remote or relocation.
+I build and test LLM agents: the model proposes, deterministic code validates, and every outcome can be traced back to its cause.
+Taipei, Taiwan (UTC+8); Open to remote work.
 
 Graduated from National Taiwan Normal University (B.S., Learning Sciences, 2026). My HCI background shapes how I approach the interaction between people and complex systems.
 
@@ -28,14 +28,14 @@ My direction is AI-native consumer products: I want to build products people use
 
 ## Projects
 ### VIRAL - One whisper, a living town
-Status: deployed; period: 2026; last verified: 2026-10-19; review: owner-attested.
+Status: deployed; period: 2026; last verified: 2026-12-14; review: owner-attested.
 AI-driven town simulation: whisper a sentence to a resident and watch its consequences. Gemma on AMD generates character reactions; a deterministic engine validates actions and records causal events.
 Contribution: Roy handled AI Agent testing and iteration; his teammate handled competition materials, interface and visual design. They jointly developed the concept and gameplay.
 Technology: TypeScript, Next.js, Gemma, AMD Token Factory
 Results: Published a playable experience with validated model actions and an inspectable chain of causes.
-Limitations: Live runs depend on model latency. Entertainment claims have not been validated with human playtesters. Roy confirms completion and submission to AMD Developer Hackathon ACT III; results are pending. Division of work is explicitly owner-attested; competition results remain unknown.
+Limitations: Live runs depend on model latency. Entertainment claims have not been validated with human playtesters. Roy confirms completion and submission to AMD Developer Hackathon ACT III. Division of work is explicitly owner-attested.
 Lessons: Separate model-generated decisions from deterministic state changes and make failures observable.
-Evidence: [viral-readme](https://github.com/theroyatlas/viral-town/blob/cbab86c5b978cfa522cf2c3307a8bad236e2db49/README.md) · chat-roy-20261019-chat-attribution
+Evidence: [viral-readme](https://github.com/theroyatlas/viral-town/blob/cbab86c5b978cfa522cf2c3307a8bad236e2db49/README.md) · chat-roy-20261019-chat-attribution · chat-roy-20261214-remote-eval
 
 ### Market Sentiment x TAIEX
 Status: research-completed; period: 2025; last verified: 2026-10-19; review: published-baseline.
@@ -68,14 +68,12 @@ Lessons: Make data grain and proxy assumptions visible alongside comparisons.
 Evidence: [university-readme](https://github.com/theroyatlas/taiwan-uni-cp-value/blob/5881b1df4347ecf449ae94f946afc4733a2d3afb/README.md) · chat-roy-20261031-positioning
 
 ## Competitions
-- AMD Developer Hackathon ACT III, Track 4 - Create a New Kind of Experience, 2026-10. Status: submitted. Submitted: true. Result: unknown. VIRAL is completed and submitted, according to Roy's explicit statement on 2026-10-19. Results are pending; no award is claimed. The official submission receipt has not been independently verified.
-  Evidence: [viral-readme](https://github.com/theroyatlas/viral-town/blob/cbab86c5b978cfa522cf2c3307a8bad236e2db49/README.md) · roy-viral-submitted
+- AMD Developer Hackathon ACT III, Track 4 - Create a New Kind of Experience, 2026-10. Status: submitted. Submitted: true. Roy submitted VIRAL with a teammate. The official submission receipt has not been independently verified.
+  Evidence: [viral-readme](https://github.com/theroyatlas/viral-town/blob/cbab86c5b978cfa522cf2c3307a8bad236e2db49/README.md) · roy-viral-submitted · chat-roy-20261214-remote-eval
 
 ## Explicit owner statements
 - Development direction: AI-native Consumer Products, AI Agent Engineering, Creative Technology, Interactive Experiences. Building products with usage, return visits and willingness to pay is an aspiration, not a reported outcome. (Roy, 2026-10-19; Explicit owner instruction during Identity OS phase 2)
-- VIRAL has been completed and submitted to AMD Developer Hackathon ACT III. Competition results have not been announced. (Roy, 2026-10-19; Explicit owner instruction during Identity OS phase 2)
-- VIRAL is a team project. Roy handled AI Agent testing and iteration; the teammate handled competition materials, interface and visual design; concept and gameplay were shared. (Roy, 2026-10-19; Explicit owner statement in the Identity OS conversation)
-- Roy is currently focusing on memory for AI agents and is open to global remote work and to relocating abroad. (Roy, 2026-10-31; Explicit owner statement in the Identity OS conversation)
+- Applied AI engineer based in Taipei (UTC+8), open to remote work. Current focus: agent testing and evaluation. AMD Developer Hackathon ACT III · Track 4 (Create a New Kind of Experience), October 2026: submitted VIRAL with my teammate. Two-person hackathon team: I did the AI agent testing and iteration; my teammate did the competition materials, interface and visual design; we shared the concept and gameplay. (Roy, 2026-12-14; Explicit owner approval in chat of the published profile README wording (theroyatlas/theroyatlas aca0bf9))
 
 ## Skills already published
 Applied NLP: Python, PyTorch, Hugging Face Transformers, BERT fine-tuning, pandas, Jupyter
@@ -86,7 +84,7 @@ Toolchain: Git / GitHub, Cursor, Claude Code, GitHub Copilot, Godot, Figma, Dock
 ## Education
 National Taiwan Normal University (NTNU); B.S. in Learning Sciences; 2021 - 2026
 
-<!-- Generated from theroyatlas/builder-context. Edit canonical JSON, not this file. Revision: 9c3f63628b1a3edd11209aec4510836ceda059d315a4f63de347900dde5e7bfc -->
+<!-- Generated from theroyatlas/builder-context. Edit canonical JSON, not this file. Revision: d34b6c3a597a291933f257cb5314c004aaedcb0a299565ff6856433ec7ed3f69 -->
 # Introductions by audience
 
 ## AI Engineer / Full-stack Engineer
@@ -111,7 +109,7 @@ Emphasis: VIRAL: emergent narrative and visible causality; Nucleus.io: interacti
 Select only relevant projects from the current public bundle. Project and team attribution limits still apply.
 
 ## Hackathon Applications
-I am Roy Wang, an AI product builder interested in agent systems and new interactive experiences. VIRAL combines model-generated character decisions with deterministic simulation. AMD Developer Hackathon ACT III: submitted; results pending (source: owner-attested, 2026-10-19).
+I am Roy Wang, an AI product builder interested in agent systems and new interactive experiences. VIRAL combines model-generated character decisions with deterministic simulation. AMD Developer Hackathon ACT III: submitted (source: owner-attested, 2026-12-14).
 
 Emphasis: Working prototype and traceable technical evidence; Individual and team contribution must be confirmed per application; Submission is not acceptance or an award
 
