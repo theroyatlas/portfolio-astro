@@ -1,0 +1,23 @@
+{
+  "repository": "theroyatlas/builder-context",
+  "commit": "95a16d4c41cc3608a8ad3983b7d5ba8535b62362",
+  "revision": "9c3f63628b1a3edd11209aec4510836ceda059d315a4f63de347900dde5e7bfc",
+  "snapshot": "public: links into the private source repository removed",
+  "sourceFiles": {
+    "generated/public.json": "4f22381397bc0f6b1e6b980e5d43401a357986d572311307e4ac27a10669bdce",
+    "generated/profile-readme.md": "d88c273ed591d167a36f1d035cd1b090c84150410aa56d5d87940a2201ff33bb",
+    "AI_CONTEXT.md": "7396148942c6ff1a1a2e36e62ca9f9b77a48393b42d8b3174e2b905b0bd50004",
+    "generated/resume.md": "aed42805be73adfffa43857a092d99e9b15c473612e9683f8f4c0244dfb37e04",
+    "generated/resume.html": "edb3f6b33227cdfa1ec72400cad2d8e36310daf66507750deac513050ddb975e",
+    "generated/linkedin.md": "85447a60ae4b73b2ac70352e3c1066da69d3c5cea638fd694b2eda8f13ac3fe8",
+    "generated/applications.json": "7f68d5eb13ffbe219ff1737c2e63eb1b2cccf672734cb806de897b420dd02152",
+    "generated/introductions.md": "ef9ed2086d0cde12f5ac9b060800aa0c244a804de81f53cbce754710350126c4",
+    "generated/introductions.json": "a46beaba3ad31dba194c7bf2442adecbd5d9c42f7f5a71a640867b2e1ab94a15"
+  },
+  "files": {
+    "generated/public.json": "3b5909d9480f775c547bce7ff8904f66f1aa04203169d1da5b9644630d0a3bc4",
+    "generated/resume.html": "66434e5c4a093bd55919c43931541eabf4ccdde0309c0fdf739fdb196a4e1e37",
+    "AI_CONTEXT.md": "a50ff1efaa0e92d1ba67300105558ab0e772aecac916779b0ca5ab2f853856a4",
+    "generated/introductions.md": "ef9ed2086d0cde12f5ac9b060800aa0c244a804de81f53cbce754710350126c4"
+  }
+}

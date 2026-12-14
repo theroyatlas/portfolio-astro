@@ -24,13 +24,9 @@ pnpm-debug.log*
 .idea/
 
 .identity-tools/
-# Generated from one pinned canonical commit at build time; never commit stale snapshots.
-src/data/identity.json
-public/identity.json
-public/identity-source.json
+# The identity snapshot (src/data/identity.json, public/identity*.json, resume.html, ai-context.md,
+# introductions.md, llms.txt) is committed: its source repository is private, so the build cannot fetch it.
+# Refresh it with: IDENTITY_SOURCE_DIR=<path to builder-context> npm run sync:identity
+# Built in CI only:
 public/identity-build.json
-public/resume.html
-public/ai-context.md
-public/introductions.md
-public/llms.txt
 public/Roy_Wang_Resume.pdf

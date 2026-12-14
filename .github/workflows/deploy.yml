@@ -6,11 +6,6 @@ on:
     branches: [ main ]
   # Allows you to run this workflow manually from the Actions tab on GitHub.
   workflow_dispatch:
-    inputs:
-      source_commit:
-        description: 'Optional immutable builder-context commit (40 hex characters); blank uses main'
-        required: false
-        type: string
 
 # Allow this job to clone the repo and create a page deployment
 permissions:
@@ -31,11 +26,8 @@ jobs:
           node-version: '24'
           cache: npm
       - run: npm ci
-      - name: Pull one immutable public identity revision
+      - name: Verify the committed identity snapshot (no fetch; the source repository is private)
         run: npm run sync:identity
-        env:
-          GH_TOKEN: ${{ github.token }}
-          IDENTITY_SOURCE_COMMIT: ${{ inputs.source_commit }}
       - name: Install the PDF renderer
         run: npm install --prefix .identity-tools --no-package-lock --no-save puppeteer@24.40.0
       - name: Generate the public resume PDF

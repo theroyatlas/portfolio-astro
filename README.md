@@ -29,4 +29,17 @@ npm run build
 npm run preview
 ```
 
-Pushes to `main` run `.github/workflows/deploy.yml`, which builds with Node 22 and deploys to GitHub Pages.
+Pushes to `main` run `.github/workflows/deploy.yml`, which builds with Node 24 and deploys to GitHub Pages.
+
+## Profile data
+
+The profile, projects and resume come from a committed snapshot (`src/data/identity.json`, `public/identity.json`,
+`public/resume.html`, `public/ai-context.md`, `public/introductions.md`, `public/identity-source.json`).
+`npm run build` only checks that snapshot against `public/identity-source.json`; it makes no network request.
+To refresh it from a local checkout of the private source repository:
+
+```sh
+IDENTITY_SOURCE_DIR=../builder-context npm run sync:identity
+```
+
+Links into the private source repository are removed from the snapshot, because visitors would get a 404.

@@ -1,0 +1,8 @@
+# The identity snapshot is checked by SHA-256 of its exact bytes, so keep LF on every OS.
+src/data/identity.json text eol=lf
+public/identity.json text eol=lf
+public/identity-source.json text eol=lf
+public/resume.html text eol=lf
+public/ai-context.md text eol=lf
+public/introductions.md text eol=lf
+public/llms.txt text eol=lf
